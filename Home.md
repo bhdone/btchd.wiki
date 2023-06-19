@@ -241,7 +241,7 @@ This file can be edited using any editor, and for information on how to modify t
 The format of the configuration file is Json text, named "config.json" by default, below is an example, your configuration file will look similar to the one below.
 ```json
 {
-    "testnet": true,
+    "testnet": false,
     "noproxy": true,
     "reward": "38CLnjuj31ifZMXZV8UhbyCo3fNP46Lszy",
     "seed": "bird convince trend skin lumber escape crater describe ...",
@@ -250,7 +250,7 @@ The format of the configuration file is Json text, named "config.json" by defaul
         "/home/matthew/data/plotfiles2"
     ],
     "rpc": {
-        "host": "http://127.0.0.1:18732",
+        "host": "http://127.0.0.1:8732",
     },
     "timelords": [
         "timelord.bhd.one:19191"
